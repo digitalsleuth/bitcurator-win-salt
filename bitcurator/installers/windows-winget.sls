@@ -4,10 +4,10 @@
 # Category: Utilities
 # Author: Microsoft
 # License: MIT License (https://github.com/microsoft/winget-cli/blob/master/LICENSE)
-# Version: 1.29.380
+# Version: 1.30.320
 # Notes: 
 
-{% set version = '1.29.380' %}
+{% set version = '1.30.320' %}
 {% set user = salt['pillar.get']('bitcurator_user', 'bcadmin') %}
 {% set LOCALAPPDATA = salt['environ.get']('LOCALAPPDATA') %}
 {% set winget_version = salt['cmd.powershell']('$(try { winget -v } catch { "0" }).split("v")[1]') %}

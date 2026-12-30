@@ -4,10 +4,10 @@
 # Category: Utilities
 # Author: namazso
 # License: GNU General Public License 3.0 (https://github.com/namazso/OpenHashTab/blob/master/COPYING)
-# Version: 3.1.1
+# Version: 3.2.0
 # Notes: 
 
-{% set version = '3.1.1' %}
+{% set version = '3.2.0' %}
 {% set downloads = salt['pillar.get']('downloads', 'C:\\bitcurator-downloads') %}
 {% from 'bitcurator/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('openhashtab') %}
